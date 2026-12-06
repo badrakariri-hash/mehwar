@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مِحور | MEHWAR - منصة تعليمية تفاعلية</title>
+    <meta name="description" content="منصة مِحور التعليمية التفاعلية لاستكشاف مجالات التقنية الرقمية وتطوير المهارات واختبار المعرفة.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Header & Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand-logo" data-nav="home" aria-label="العودة إلى الرئيسية">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="10" fill="#BDEBD5"/>
+                        <path d="M16 6L24.5 11V21L16 26L7.5 21V11L16 6Z" stroke="#24483B" stroke-width="2.2" stroke-linejoin="round"/>
+                        <circle cx="16" cy="16" r="3.5" fill="#24483B"/>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-ar">مِحور</span>
+                    <span class="brand-divider">|</span>
+                    <span class="brand-en">MEHWAR</span>
+                </span>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="main-nav">
+                <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+                <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-nav="home">الرئيسية</a></li>
+                    <li><a href="#explore" class="nav-link" data-nav="explore">استكشف</a></li>
+                    <li><a href="#quizzes" class="nav-link" data-nav="quizzes">الاختبارات</a></li>
+                    <li><a href="#about" class="nav-link" data-nav="about">عن المنصة</a></li>
+                    <li><a href="#students" class="nav-link" data-nav="students">عمل الطلاب</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" id="main-content">
+        <!-- 1. HOME PAGE -->
+        <section id="view-home" class="page-view active" aria-labelledby="hero-heading">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <span class="hero-badge">اكتشف التقنية، طوّر مهاراتك، واختبر معرفتك.</span>
+                        <h1 id="hero-heading" class="hero-title">رحلتك إلى عالم التقنية تبدأ من هنا</h1>
+                        <p class="hero-description">
+                            منصة <strong>مِحور | MEHWAR</strong> التعليمية التفاعلية تساعدك على فهم أبرز مجالات التقنية الرقمية بأسلوب مبسط ومنظم، مع أمثلة واقعية واختبارات قصيرة تقيس مدى استيعابك.
+                        </p>
+                        <div class="hero-actions">
+                            <button type="button" class="btn btn-primary btn-lg" data-nav="explore">
+                                <span>ابدأ الاستكشاف</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M19 12H5"/>
+                                    <path d="M12 19l-7-7 7-7"/>
+                                </svg>
+                            </button>
+                            <button type="button" class="btn btn-secondary btn-lg" data-nav="quizzes">
+                                <span>جرّب الاختبارات</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual" aria-hidden="true">
+                        <div class="hero-illustration-card">
+                            <div class="mini-pill pill-sky">الأمن السيبراني</div>
+                            <div class="mini-pill pill-lavender">البرمجة والتطبيقات</div>
+                            <div class="mini-pill pill-mint">الذكاء الاصطناعي</div>
+                            <div class="mini-pill pill-cream">المواطنة الرقمية</div>
+                            <div class="hero-center-emblem">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="32" cy="32" r="28" fill="#BDEBD5"/>
+                                    <path d="M32 14L47 22.5V39.5L32 48L17 39.5V22.5L32 14Z" stroke="#24483B" stroke-width="2.8" stroke-linejoin="round"/>
+                                    <circle cx="32" cy="31" r="6" fill="#24483B"/>
+                                </svg>
+                                <span class="emblem-label">تعلّم • طبّق • اختبر</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Four Main Fields Preview -->
+            <div class="section-block">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">المجالات التقنية الأربعة</h2>
+                        <p class="section-subtitle">اختر المجال الذي يثير فضولك وابدأ رحلة التعلّم خطوة بخطوة.</p>
+                    </div>
+                    <div class="fields-grid" id="home-fields-grid"></div>
+                </div>
+            </div>
+
+            <!-- Platform Features -->
+            <div class="section-block section-tinted">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">لماذا منصة مِحور؟</h2>
+                        <p class="section-subtitle">تجربة تعليمية مصممة لتكون واضحة، ممتعة، ومناسبة للطلاب.</p>
+                    </div>
+                    <div class="features-grid" id="home-features-grid"></div>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="section-block">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">المنصة بالأرقام</h2>
+                        <p class="section-subtitle">نظرة سريعة على المحتوى التعليمي والاختبارات المتاحة وإنجازك الشخصي.</p>
+                    </div>
+                    <div class="stats-grid" id="home-stats-grid"></div>
+                </div>
+            </div>
+
+            <!-- Final Call to Action -->
+            <div class="section-block">
+                <div class="container">
+                    <div class="cta-banner">
+                        <div class="cta-text">
+                            <h2 class="cta-title">جاهز لاختبار معلوماتك التقنية؟</h2>
+                            <p class="cta-subtitle">تصفح الدروس المبسطة أو انتقل مباشرة إلى الاختبارات التفاعلية لقياس مستواك وحفظ أعلى درجة تحققها.</p>
+                        </div>
+                        <div class="cta-actions">
+                            <button type="button" class="btn btn-primary btn-lg" data-nav="explore">ابدأ الاستكشاف</button>
+                            <button type="button" class="btn btn-outline btn-lg" data-nav="quizzes">انتقل للاختبارات</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. EXPLORE FIELDS PAGE -->
+        <section id="view-explore" class="page-view" aria-labelledby="explore-heading">
+            <div class="container page-container">
+                <div class="page-header-card">
+                    <span class="page-eyebrow">مسارات التعلّم</span>
+                    <h1 id="explore-heading" class="page-title">استكشف المجالات التقنية</h1>
+                    <p class="page-lead">تضم منصة مِحور أربعة مجالات رقمية أساسية. اضغط على أي مجال لقراءة مواضيعه التعليمية المبسطة وأمثلته الواقعية.</p>
+                </div>
+
+                <div class="fields-grid fields-grid-explore" id="explore-fields-grid"></div>
+            </div>
+        </section>
+
+        <!-- 3. INDIVIDUAL FIELD DETAILS PAGE -->
+        <section id="view-field-detail" class="page-view" aria-labelledby="field-detail-title">
+            <div class="container page-container">
+                <div class="detail-top-bar">
+                    <button type="button" class="btn btn-secondary" data-nav="explore">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"/>
+                            <path d="M12 5l7 7-7 7"/>
+                        </svg>
+                        <span>العودة إلى استكشف</span>
+                    </button>
+                    <button type="button" class="btn btn-primary" id="field-go-quiz-btn">
+                        <span>اختبر معرفتك في هذا المجال</span>
+                    </button>
+                </div>
+
+                <div class="field-hero-banner" id="field-detail-banner">
+                    <div class="field-hero-icon" id="field-detail-icon"></div>
+                    <div class="field-hero-info">
+                        <span class="page-eyebrow">تفاصيل المجال</span>
+                        <h1 id="field-detail-title" class="page-title"></h1>
+                        <p id="field-detail-definition" class="field-definition"></p>
+                    </div>
+                </div>
+
+                <!-- Topics Selector Pills -->
+                <div class="topics-nav-wrapper">
+                    <h2 class="topics-nav-heading">المواضيع التعليمية في هذا المجال:</h2>
+                    <div class="topics-tabs" id="field-topics-tabs" role="tablist" aria-label="مواضيع المجال"></div>
+                </div>
+
+                <!-- Active Topic Content Card -->
+                <article class="topic-detail-card" id="topic-detail-card" aria-live="polite">
+                    <div class="topic-card-header">
+                        <span class="topic-step-badge" id="topic-step-badge"></span>
+                        <h3 class="topic-title" id="topic-title"></h3>
+                    </div>
+
+                    <div class="topic-body-grid">
+                        <div class="topic-main-col">
+                            <div class="topic-section">
+                                <h4 class="topic-subheading">الشرح المبسط</h4>
+                                <p class="topic-explanation" id="topic-explanation"></p>
+                            </div>
+
+                            <div class="topic-example-box">
+                                <div class="example-header">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M9 18h6"/>
+                                        <path d="M10 22h4"/>
+                                        <path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"/>
+                                    </svg>
+                                    <span>مثال من الحياة اليومية</span>
+                                </div>
+                                <p class="topic-example-text" id="topic-example"></p>
+                            </div>
+                        </div>
+
+                        <aside class="topic-side-col">
+                            <div class="topic-visual-box" id="topic-visual-box"></div>
+                            <div class="topic-keypoints-box">
+                                <h4 class="topic-subheading">أبرز النقاط والحقائق</h4>
+                                <ul class="keypoints-list" id="topic-keypoints"></ul>
+                            </div>
+                        </aside>
+                    </div>
+
+                    <div class="topic-footer-actions">
+                        <button type="button" class="btn btn-secondary" data-nav="explore">العودة إلى استكشف</button>
+                        <button type="button" class="btn btn-primary" id="next-topic-btn">
+                            <span id="next-topic-btn-text">الموضوع التالي</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M19 12H5"/>
+                                <path d="M12 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. QUIZZES PAGE -->
+        <section id="view-quizzes" class="page-view" aria-labelledby="quizzes-heading">
+            <div class="container page-container">
+                <!-- Quiz Hub (List of 4 Field Quizzes) -->
+                <div id="quiz-hub">
+                    <div class="page-header-card">
+                        <span class="page-eyebrow">التقييم التفاعلي</span>
+                        <h1 id="quizzes-heading" class="page-title">الاختبارات القصيرة</h1>
+                        <p class="page-lead">اختر أحد المجالات الأربعة لبدء اختبار تفاعلي مكون من 3 أسئلة. تحفظ المنصة أفضل درجة تحققها تلقائياً.</p>
+                    </div>
+
+                    <div class="quiz-summary-banner" id="quiz-summary-banner"></div>
+                    <div class="quizzes-grid" id="quizzes-list-grid"></div>
+                </div>
+
+                <!-- Quiz Runner (3 Distinct Stages) -->
+                <div id="quiz-runner" class="quiz-runner hidden">
+                    <!-- Stage 1: Quiz Start Screen -->
+                    <div id="quiz-stage-start" class="quiz-card quiz-stage hidden">
+                        <div class="quiz-start-icon" id="quiz-start-icon"></div>
+                        <span class="page-eyebrow" id="quiz-start-field-label"></span>
+                        <h2 class="quiz-stage-title" id="quiz-start-title"></h2>
+                        <p class="quiz-stage-desc" id="quiz-start-desc"></p>
+
+                        <div class="quiz-meta-pills">
+                            <span class="meta-pill">عدد الأسئلة: 3 أسئلة</span>
+                            <span class="meta-pill">3 خيارات لكل سؤال</span>
+                            <span class="meta-pill" id="quiz-start-best-score">أفضل درجة: لم يُختبر بعد</span>
+                        </div>
+
+                        <div class="quiz-stage-actions">
+                            <button type="button" class="btn btn-primary btn-lg" id="quiz-begin-btn">ابدأ الاختبار</button>
+                            <button type="button" class="btn btn-secondary btn-lg" id="quiz-start-back-btn">العودة إلى الاختبارات</button>
+                        </div>
+                    </div>
+
+                    <!-- Stage 2: Question Screen -->
+                    <div id="quiz-stage-question" class="quiz-card quiz-stage hidden">
+                        <div class="quiz-progress-header">
+                            <div class="quiz-progress-top">
+                                <span class="quiz-field-tag" id="quiz-question-field-tag"></span>
+                                <span class="quiz-progress-text" id="quiz-progress-text">السؤال 1 من 3</span>
+                            </div>
+                            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33" id="quiz-progress-bar-container">
+                                <div class="progress-fill" id="quiz-progress-fill" style="width: 33.33%;"></div>
+                            </div>
+                        </div>
+
+                        <h2 class="quiz-question-text" id="quiz-question-text"></h2>
+
+                        <div class="quiz-options-list" id="quiz-options-list" role="radiogroup" aria-label="خيارات الإجابة"></div>
+
+                        <div class="quiz-feedback-box hidden" id="quiz-feedback-box" role="status" aria-live="polite">
+                            <div class="feedback-icon" id="quiz-feedback-icon"></div>
+                            <div class="feedback-content">
+                                <strong class="feedback-title" id="quiz-feedback-title"></strong>
+                                <p class="feedback-detail" id="quiz-feedback-detail"></p>
+                            </div>
+                        </div>
+
+                        <div class="quiz-question-footer">
+                            <button type="button" class="btn btn-secondary" id="quiz-abort-btn">العودة إلى الاختبارات</button>
+                            <button type="button" class="btn btn-primary hidden" id="quiz-next-btn">
+                                <span id="quiz-next-btn-label">السؤال التالي</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M19 12H5"/>
+                                    <path d="M12 19l-7-7 7-7"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Stage 3: Final Results Screen -->
+                    <div id="quiz-stage-results" class="quiz-card quiz-stage hidden">
+                        <div class="results-badge-circle" id="results-badge-circle">
+                            <span class="results-score-big" id="results-score-big">3 / 3</span>
+                        </div>
+                        <h2 class="quiz-stage-title" id="results-heading">اكتمل الاختبار!</h2>
+                        <p class="results-summary-text" id="results-summary-text"></p>
+
+                        <div class="results-notice-card" id="results-best-notice"></div>
+
+                        <div class="quiz-stage-actions">
+                            <button type="button" class="btn btn-primary btn-lg" id="quiz-retry-btn">إعادة الاختبار</button>
+                            <button type="button" class="btn btn-secondary btn-lg" id="quiz-return-btn">العودة إلى الاختبارات</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ABOUT PAGE -->
+        <section id="view-about" class="page-view" aria-labelledby="about-heading">
+            <div class="container page-container">
+                <div class="page-header-card">
+                    <span class="page-eyebrow">تعريف بالمشروع</span>
+                    <h1 id="about-heading" class="page-title">عن منصة مِحور | MEHWAR</h1>
+                    <p class="page-lead">منصة تعليمية تفاعلية تهدف إلى تبسيط مفاهيم التقنية الرقمية لطلاب المرحلة الثانوية والمهتمين بالتقنية.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h2 class="about-card-title">فكرة المشروع</h2>
+                        <p>
+                            تنطلق فكرة منصة <strong>مِحور | MEHWAR</strong> من الحاجة إلى تقديم المحتوى التقني باللغة العربية بأسلوب منظم ومحبب، يجمع بين القراءة المبسطة والتطبيق التفاعلي، بحيث ينتقل المتعلم من فهم المفهوم إلى اختباره مباشرة في بيئة هادئة ومريحة بصرياً.
+                        </p>
+                    </div>
+
+                    <div class="about-card">
+                        <h2 class="about-card-title">الأهداف الرئيسية</h2>
+                        <ul class="about-list">
+                            <li>تقديم المعلومات التقنية بطريقة مبسطة ومنظمة بعيداً عن التعقيد.</li>
+                            <li>تعريف الطلاب بأبرز مجالات التقنية الرقمية المعاصرة.</li>
+                            <li>توفير تجربة تعلّم تفاعلية تشجع على الاستكشاف والبحث.</li>
+                            <li>قياس مستوى المعرفة عبر اختبارات قصيرة فورية التقييم.</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-card">
+                        <h2 class="about-card-title">الفئة المستهدفة</h2>
+                        <ul class="about-list">
+                            <li>طلاب وطالبات المرحلة الثانوية.</li>
+                            <li>المبتدئون والمهتمون باكتشاف عالم التقنية الرقمية.</li>
+                            <li>المعلمون الباحثون عن نموذج تطبيقي لمشاريع تقنية الويب.</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-card">
+                        <h2 class="about-card-title">المجالات التعليمية الأربعة</h2>
+                        <ul class="about-list">
+                            <li><strong>الأمن السيبراني:</strong> حماية الحسابات والبيانات والشبكات.</li>
+                            <li><strong>البرمجة وتطوير التطبيقات:</strong> الخوارزميات وبناء الويب.</li>
+                            <li><strong>الذكاء الاصطناعي:</strong> تعلّم الآلة وتطبيقاته وأخلاقياته.</li>
+                            <li><strong>المواطنة الرقمية:</strong> البصمة الرقمية والسلوك المسؤول.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="about-card about-card-wide">
+                    <h2 class="about-card-title">الجوانب التعليمية والبرمجية التفاعلية</h2>
+                    <p>
+                        صُممت المنصة باستخدام تقنيات الويب القياسية (HTML5، CSS3، JavaScript) دون الحاجة إلى خادم خارجي أو تسجيل دخول، وتستلهم نظام الاختبارات فيها من المشروع العملي في مقرر التقنية الرقمية، حيث يتكون كل اختبار من ثلاثة أسئلة متعددة الاختيارات بثلاثة بدائل وإجابة واحدة صحيحة مع تغذية راجعة فورية. كما توظف المنصة المصفوفات لتنظيم المحتوى، والمتغيرات والجمل الشرطية لإدارة الاختبارات، وذاكرة المتصفح المحلية (LocalStorage) لحفظ أفضل الدرجات وتقدم الطالب تلقائياً.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. STUDENT WORK PAGE (عمل الطلاب) -->
+        <section id="view-students" class="page-view" aria-labelledby="students-heading">
+            <div class="container page-container">
+                <div class="page-header-card">
+                    <span class="page-eyebrow">فريق الإعداد والتطوير</span>
+                    <h1 id="students-heading" class="page-title">عمل الطلاب</h1>
+                    <p class="page-lead">نفخر بتقديم فريق العمل الذي ساهم في إعداد وتطوير منصة مِحور التعليمية.</p>
+                </div>
+
+                <div class="students-grid" id="students-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="brand-ar">مِحور</span>
+                <span class="brand-divider">|</span>
+                <span class="brand-en">MEHWAR</span>
+                <p class="footer-tagline">اكتشف التقنية، طوّر مهاراتك، واختبر معرفتك.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home" data-nav="home">الرئيسية</a>
+                <a href="#explore" data-nav="explore">استكشف</a>
+                <a href="#quizzes" data-nav="quizzes">الاختبارات</a>
+                <a href="#about" data-nav="about">عن المنصة</a>
+                <a href="#students" data-nav="students">عمل الطلاب</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
